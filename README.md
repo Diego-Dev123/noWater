@@ -1,5 +1,4 @@
 
-
 <p align="center">
   <img src="./assets/branding/icon.png" alt="NoWater Logo" width="160">
 </p>
@@ -14,15 +13,26 @@
 
 <p align="center">
   <a href="https://github.com/Diego-Dev123/noWater/releases/latest/download/NoWater.apk">
-    <strong>Descargar APK para Android</strong>
+    <strong>Descargar para Android (.apk)</strong>
   </a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Diego-Dev123/noWater/releases">
-    Versiones disponibles
+  &nbsp;|&nbsp;
+  <a href="https://github.com/Diego-Dev123/noWater/releases/latest/download/NoWater.ipa">
+    <strong>Descargar para iOS (.ipa)</strong>
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Diego-Dev123/noWater/releases">
+    Ver todas las versiones
+  </a>
+</p>
+
+<p align="center">
+  <sub>Android: instalación directa. iOS: requiere firma e instalación mediante Sideloadly o equivalente.</sub>
+</p>
+
 ---
+
 
 
 ---
