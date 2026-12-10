@@ -1,6 +1,7 @@
 
+
 <p align="center">
-  <img src="assets/logo.png" alt="NoWater" width="180">
+  <img src="./assets/branding/icon.png" alt="NoWater Logo" width="160">
 </p>
 
 <h1 align="center">NoWater</h1>
@@ -20,6 +21,9 @@
     Versiones disponibles
   </a>
 </p>
+
+---
+
 
 ---
 
