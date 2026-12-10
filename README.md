@@ -11,15 +11,17 @@
   Gratis, sin publicidad y sin registro.
 </p>
 
+
 <p align="center">
-  <a href="https://github.com/Diego-Dev123/noWater/releases/latest/download/NoWater.apk">
+  <a href="https://github.com/Diego-Dev123/noWater/releases/download/NoWaterv1/NoWater.apk">
     <strong>Descargar para Android (.apk)</strong>
   </a>
   &nbsp;|&nbsp;
-  <a href="https://github.com/Diego-Dev123/noWater/releases/latest/download/NoWater.ipa">
+  <a href="https://github.com/Diego-Dev123/noWater/releases/download/NoWaterv1IOs/NoWater.ipa">
     <strong>Descargar para iOS (.ipa)</strong>
   </a>
 </p>
+
 
 <p align="center">
   <a href="https://github.com/Diego-Dev123/noWater/releases">
